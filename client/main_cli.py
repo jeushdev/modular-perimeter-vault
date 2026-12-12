@@ -59,7 +59,7 @@ def run_station():
         if choice == "1":
             raw_site = input("Enter website/service domain: ")
             raw_user = input("Enter username: ")
-            raw_pass = input("Enter password: ")
+            raw_pass = getpass.getpass("Enter password: ")
 
             site_name = sanitizer.sanitize_string(raw_site)
             username = sanitizer.sanitize_string(raw_user)
